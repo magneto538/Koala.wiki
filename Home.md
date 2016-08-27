@@ -1,6 +1,6 @@
 ### Koala v1.0.0's guide was a PDF file which came with the library. The guide has been completely moved to GitHub Wiki.
 
-This library (hereby known as "Koala”) is a collection of functions and macros which enormously simplify the process of writing scripts. 
+This library (hereby known as "Koala”) is a collection of functions and macros which enormously simplify the process of writing scripts in Kontakt KSP scripting language.
 
 The usage of this library will improve significantly the look and readability of your scripts, as well as allowing super fast access to advanced functions not available with standard KSP code. 
 
