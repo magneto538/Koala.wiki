@@ -9,3 +9,10 @@ The usage of this library will improve significantly the look and readability of
 We are not going to explain basic Kontakt scripting features, so be sure to know them well.
 
 ## Index
+
+* [Home](Home)
+
+* [Installation](Installation)
++ [Include Koala Library into your Script](Include Koala Library into your Script)
+
+* [GUI features](GUI features)
