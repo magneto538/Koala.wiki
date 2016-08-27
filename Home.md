@@ -22,3 +22,4 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [Set UI controls data](Set UI controls data)
 * [Get default UI controls data](Get default UI controls data)
 * [Get current UI controls data](Get current UI controls data)
+* [Reset UI controls data](Reset UI controls data)
