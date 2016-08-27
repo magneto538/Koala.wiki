@@ -15,7 +15,7 @@ After installing Sublime Text 3 BETA and Kontakt, you need to setup SublimeText 
 
 ### Install Package Control
 
-Package Control is an extension for Sublime Text 3 which enables the developer to access to a ton of Sublime Text packages. By installing Package Control, you will be able to search the repository and download all the packages you need.
+**Package Control** is an extension for Sublime Text 3 which enables the developer to access to a ton of Sublime Text packages. By installing Package Control, you will be able to search the repository and download all the packages you need.
 
 **To install Package Control, [please refer to this guide](https://packagecontrol.io/installation)**.
 
@@ -36,3 +36,10 @@ A snippet is a single file which contains a "shortcut" to a specific function. W
 
 Koala's snippets, once again, have been created using the marvelous [KSP Snippet Maker](https://github.com/SamWindell/KSP-Snippet-Maker) by Sam Windell.
 
+To install Koala snippets from Package Control:
+
+1. Open the Command Palette from the Tools menu or <kbd>Command</kbd><kbd>Shift</kbd><kbd>P</kbd> (OS X) or <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>P</kbd> (Windows)
+2. Type “Install Package”. This command executes Package Control.
+3. Type “Koala" and select "Snippets for Koala, an advanced KSP library for developers"
+4. Hit Enter to install
+5. Restart Sublime
