@@ -21,3 +21,4 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [Create UI controls](Create UI controls)
 * [Set UI controls data](Set UI controls data)
 * [Get default UI controls data](Get default UI controls data)
+* [Get current UI controls data](Get current UI controls data)
