@@ -17,7 +17,7 @@ After installing Sublime Text 3 BETA and Kontakt, you need to setup SublimeText 
 
 **Package Control** is an extension for Sublime Text 3 which enables the developer to access to a ton of Sublime Text packages. By installing Package Control, you will be able to search the repository and download all the packages you need.
 
-**To install Package Control, [please refer to this guide](https://packagecontrol.io/installation)**.
+To install Package Control, [please refer to this guide](https://packagecontrol.io/installation).
 
 
 ### Install Sam Windell's fork of SublimeKSP
@@ -25,7 +25,7 @@ After installing Sublime Text 3 BETA and Kontakt, you need to setup SublimeText 
 Now we need to install **[Sam Windell's fork of SublimeKSP](https://github.com/nojanath/SublimeKSP)**. 
 SublimeKSP is a package for SublimeText 3 originally made by Nils Liberg. Sam did a great job by improving it. Starting from v2.0.0, **Koala is entirely based on Sam's compiler,** so you have to make sure to use it.
 
-**To install Sam Windell's fork of SublimeKSP, [please refer to this guide](https://github.com/nojanath/SublimeKSP)**
+To install Sam Windell's fork of SublimeKSP, [please refer to this guide](https://github.com/nojanath/SublimeKSP).
 
 
 ### Install Koala snippets
