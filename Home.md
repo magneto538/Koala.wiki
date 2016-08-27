@@ -18,3 +18,4 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 
 ## GUI features
 * [GUI features](GUI features)
+* [Add UI controls](Add UI controls)
