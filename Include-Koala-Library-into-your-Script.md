@@ -1,10 +1,11 @@
-Once you are all set, you have to copy the downloaded version of Koala into the root folder of your script.
+Once downloaded from Package Control, Koala will be stored inside one of Sublime Text 3 folders. 
+We need to rescue that folder in order to copy Koala to our script's root folder.
 
-## Copy Koala
+## Move Koala to the right folder
 
-1. Click on <kbd>Preferences</kbd> > <kbd>Browse Packages...</kbd>. 
-2. Select the folder "Koala" and copy it.
-3. Paste the folder into the root folder of your script.
+1. Click on <kbd>Preferences</kbd> > <kbd>Browse Packages...</kbd>
+2. Select the folder "Koala" and copy it
+3. Paste the folder into the root folder of your script
 
 
 ## Set-up your script
