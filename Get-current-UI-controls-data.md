@@ -1,3 +1,13 @@
+Koala Library features two types of functions to get a UI Control data:
+
+1. The developer can retrieve the data as declared in on init callback.
+
+2. The developer can retrieve the current data of the selected UI Control.
+
+This section will cover the first of the two methods.
+
+**NOTE: the functions to retrieve both Current and Default data ARE inline functions, therefore can be used in if statements, while loops etc.**
+
 
 ## get_type
 
