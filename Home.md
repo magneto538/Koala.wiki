@@ -8,19 +8,13 @@ The usage of this library will improve significantly the look and readability of
 
 We are not going to explain basic Kontakt scripting features, so be sure to know them well.
 
-## Index
+# Index
 
 * [Home](Home)
 
+## Installation
 * [Installation](Installation)
-⋅⋅* [Include Koala Library into your Script](Include Koala Library into your Script)
+* [Include Koala Library into your Script](Include Koala Library into your Script)
 
+## GUI features
 * [GUI features](GUI features)
-
-
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
-1. Actual numbers don't matter, just that it's a number
-⋅⋅1. Ordered sub-list
-4. And another item.
