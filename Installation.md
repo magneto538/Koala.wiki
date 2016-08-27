@@ -39,7 +39,19 @@ Koala's snippets, once again, have been created using the marvelous [KSP Snippet
 To install Koala snippets from Package Control:
 
 1. Open the Command Palette from the Tools menu or <kbd>Command</kbd><kbd>Shift</kbd><kbd>P</kbd> (OS X) or <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>P</kbd> (Windows)
-2. Type “Install Package”. This command executes Package Control.
-3. Type “Koala" and select "Snippets for Koala, an advanced KSP library for developers"
+2. Type "Install Package". This command executes Package Control.
+3. Type "Koala" and select "Snippets for Koala - An advanced KSP library for developers"
+4. Hit Enter to install
+5. Restart Sublime
+
+
+# Download Koala library
+
+**Starting from v2.0.0, Koala is available as a package on Package Control**. 
+After you downloaded it, you will have to copy all the library files to the folder where your KSP script is. We will see how to do this later.
+
+1. Open the Command Palette from the Tools menu or <kbd>Command</kbd><kbd>Shift</kbd><kbd>P</kbd> (OS X) or <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>P</kbd> (Windows)
+2. Type "Install Package". This command executes Package Control.
+3. Type "Koala" and select "Koala - An advanced KSP library for developers"
 4. Hit Enter to install
 5. Restart Sublime
