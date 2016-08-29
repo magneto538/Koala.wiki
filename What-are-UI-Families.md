@@ -28,7 +28,7 @@ Now you can perform various actions over this Family. We are going to check out 
 
 ## Additional notes on UI Controls management
 
-**Everytime a function regarding the GUI is called in on init callback, the values passed to the function override the default values.**
+**Everytime a function regarding the GUI is called in `on init` callback, the values passed to the function override the default values.**
 
 For example:
 
