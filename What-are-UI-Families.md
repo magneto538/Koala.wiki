@@ -25,3 +25,20 @@ end on
 This script creates a Family called `MIXER_FAMILY` with ID 0. Then, it creates four UI Controls assigned to MIXER_FAMILY. 
 
 Now you can perform various actions over this Family. We are going to check out all of them in this section.
+
+## Additional notes on UI Controls management
+
+**Everytime a function regarding the GUI is called in on init callback, the values passed to the function override the default values.**
+
+For example:
+
+```
+on init
+create_family(FAMILY, 1)
+create_knob(knob, FAMILY, ...)
+shift_family(FAMILY, 60, 70)
+end on
+```
+
+In this case, shift_family overrides the default values set in `create_knob` (10 and 15). If you call `reset_pos` or `reset_family_pos`, the knob position will be set at X=60 and Y=70. If you call `set_pos` or `reset_family_pos` from a different callback, obviously, the default value is not overriden.
+
