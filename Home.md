@@ -26,7 +26,7 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [UI control-specific functions](UI control-specific functions)
 
 ## UI Families
-* [Perform group actions on a set of UI Controls](Perform group actions on a set of UI Controls)
+* [What are UI Families?](What are UI Families?)
 * [Set data by Family](Set data by Family)
 * [Retrieve data by Family](Retrieve data by Family)
 * [Reset data by Family](Reset data by Family)
