@@ -23,7 +23,7 @@ Be sure to use a destination array of proper dimensions in order not to lose inf
 These are “twins” functions. See the example below.
 
 ```
-**{Save all the values of a Family inside preset_array}**
+{Save all the values of a Family inside preset_array}
 on init
 {...}
 end on
@@ -32,7 +32,7 @@ get_family_values(FAMILY, preset_array)
 end on
 ```
 ```
-**{Load all the values of a Family with the values found in preset_array}**
+{Load all the values of a Family with the values found in preset_array}
 on ui_control (recall_preset)
 set_family_values(FAMILY, preset_array)
 end on
