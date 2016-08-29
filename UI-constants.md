@@ -28,6 +28,7 @@ Here is the list of available UI Control Type IDs. They are pretty self-explanat
 
 The following example will display a different message according to the UI Control Type. In this case, the message will be “This UI Control is a Knob.”.
 
+```
 on init
 {...}
 if (get_type(get_ui_id(knob_1)) = KNOBS)
@@ -36,7 +37,7 @@ else
 message(“This UI Control is not a knob.”)
 end if
 end on
-
+```
 
 ## Specific UI Controls constants
 
@@ -52,6 +53,5 @@ end on
 
 
 ## Persistence
-* `PERSISTENT`	Set persistence settings in UI Controls declarations.
-* `NOT_PERSISTENT`	
-
+PERSISTENT	Set persistence settings in UI Controls declarations.
+NOT_PERSISTENT	
