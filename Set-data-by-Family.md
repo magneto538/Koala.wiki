@@ -10,7 +10,7 @@ This means that any previous translation will be kept and summed to the values i
 
 The constant `ALL_FAMILIES` can be used to perform the action over all the UI Controls.
 
-## set_family_visibility(<fam>,<value>) 
+## set_family_visibility
 
 All the UI Controls assigned to a specific Family can be showed or hidden. Value has to be replaced either with `VISIBLE` or `INVISIBLE`.
 
