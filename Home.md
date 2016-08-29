@@ -31,3 +31,9 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [Retrieve data by Family](Retrieve data by Family)
 * [Reset data by Family](Reset data by Family)
 * [Advanced functions](Advanced functions)
+
+## Constants
+* [System constants](System constants)
+* [UI constants](UI constants)
+* [Kontakt Fonts](Kontakt Fonts)
+* [Array-based operations constants](Array-based operations constants)
