@@ -55,9 +55,10 @@ KSP lacks of some really important coding features which can make the developer 
 The Realtime Debugger is a set of functions which allow the developer to handle in a simple, extremely powerful way many annoying debugging processes. 
 
 * [5.1 - Getting started](5.1 - Getting started)
-* [5.2 - UI debugging](5.2 - UI debugging)
-* [5.3 - MIDI and Events debugging](5.3 - MIDI and Events debugging)
-* [5.4 - Assignable UI controls](5.4 - Assignable UI controls)
+* [5.2 - UI changes when using the Debugger](5.2 - UI changes when using the Debugger)
+* [5.3 - UI debugging](5.3 - UI debugging)
+* [5.4 - MIDI and Events debugging](5.4 - MIDI and Events debugging)
+* [5.5 - Assignable UI controls](5.5 - Assignable UI controls)
 
 
 ## 6 - Constants
