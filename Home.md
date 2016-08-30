@@ -26,7 +26,7 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [2.7 - UI control-specific functions](2.7 - UI control-specific functions)
 
 ## 3 - UI Families
-* [3.1 - What are UI Families?](3.1 - What are UI Families?)
+* [3.1 - What are UI Families](3.1 - What are UI Families)
 * [3.2 - Set data by Family](3.2 - Set data by Family)
 * [3.3 - Retrieve data by Family](3.3 - Retrieve data by Family)
 * [3.4 - Reset data by Family](3.4 - Reset data by Family)
