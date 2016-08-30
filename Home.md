@@ -11,6 +11,7 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 # Index
 
 * [Home](Home)
+* [List of Koala's functions, macros and constants](List of Koala's functions, macros and constants)
 
 ## 1 - Installation
 
