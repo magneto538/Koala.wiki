@@ -32,9 +32,18 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [3.4 - Reset data by Family](3.4 - Reset data by Family)
 * [3.5 - Advanced functions](3.5 - Advanced functions)
 
+
 ## 4 - Coding utilities and array operations
+* [4.1 - Array-based operations](4.1 - Array-based operations)
+* [4.2 - Matrix-based operations](4.2 - Matrix-based operations)
+
 
 ## 5 - Realtime debugger
+* [5.1 - Getting started](5.1 - Getting started)
+* [5.2 - UI debugging](5.2 - UI debugging)
+* [5.3 - MIDI and Events debugging](5.3 - MIDI and Events debugging)
+* [5.4 - Assignable UI controls](5.4 - Assignable UI controls)
+
 
 ## 6 - Constants
 * [6.1 - System constants](6.1 - System constants)
