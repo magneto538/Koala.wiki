@@ -32,8 +32,12 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [3.4 - Reset data by Family](3.4 - Reset data by Family)
 * [3.5 - Advanced functions](3.5 - Advanced functions)
 
-## 4 - Constants
-* [4.1 - System constants](4.1 - System constants)
-* [4.2 - UI constants](4.2 - UI constants)
-* [4.3 - Kontakt Fonts](4.3 - Kontakt Fonts)
-* [4.4 - Array-based operations constants](4.4 - Array-based operations constants)
+## 4 - Coding utilities and array operations
+
+## 5 - Realtime debugger
+
+## 6 - Constants
+* [6.1 - System constants](6.1 - System constants)
+* [6.2 - UI constants](6.2 - UI constants)
+* [6.3 - Kontakt Fonts](6.3 - Kontakt Fonts)
+* [6.4 - Array-based operations constants](6.4 - Array-based operations constants)
