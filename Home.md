@@ -34,6 +34,11 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 
 
 ## 4 - Coding utilities and array operations
+
+KSP lacks of some really important coding features which can make the developer save a lot of time. When a programmer comes to KSP from a different language, he is likely to be disappointed by the need of re-think a lot of extremely simple tasks which have their dedicated functions (or methods, or how you wish to call them) in almost any other scripting language.
+
+Unfortunately, due to some theoretical limitations of KSP scripting language - such as the lack of dynamic arrays, just to pick one - it is still not possible to perform some tasks; what could be covered here, though, was covered in a pretty simple and clean way.
+
 * [4.1 - Array-based operations](4.1 - Array-based operations)
 * [4.2 - Matrix-based operations](4.2 - Matrix-based operations)
 
