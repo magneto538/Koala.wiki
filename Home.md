@@ -68,8 +68,9 @@ The Realtime Debugger is a set of functions which allow the developer to handle 
 
 Groups management in Kontakt is not good. At all. It lacks of many useful features, such as Folders of Groups. This section might help handling groups in a more clever way.
 
-* [6.1 - Basic operations on Groups](6.1 - Basic operations on Groups)
-* [6.2 - Folders of Groups](6.2 - Folders of Groups)
+* [6.1 - Introduction to Folders of Groups](6.1 - Introduction to Folders of Groups)
+* [6.2 - Organise Groups into Folders](6.2 - Organise Groups into Folders)
+* [6.3 - Process Folders of Groups](6.3 - Process Folders of Groups)
 
 
 ## 7 - Constants
