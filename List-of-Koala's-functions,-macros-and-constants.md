@@ -9,7 +9,6 @@
 * `add_menu_entry`
 * `ALL_ROWS`
 * `allow_group_folder`
-* `allow_group_folder`
 
 ## B
 * `bus_fx`
