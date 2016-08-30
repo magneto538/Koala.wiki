@@ -64,11 +64,19 @@ The Realtime Debugger is a set of functions which allow the developer to handle 
 * [5.5 - Assignable UI controls](5.5 - Assignable UI controls)
 
 
-## 6 - Constants
+## 6 - Groups 
+
+Groups management in Kontakt is not good. At all. It lacks of many useful features, such as Folders of Groups. This section might help handling groups in a more clever way.
+
+* [6.1 - Basic operations on Groups](6.1 - Basic operations on Groups)
+* [6.2 - Folders of Groups](6.2 - Folders of Groups)
+
+
+## 7 - Constants
 
 Here's the collection of all the constants used by Koala and its functions.
 
-* [6.1 - System constants](6.1 - System constants)
-* [6.2 - UI constants](6.2 - UI constants)
-* [6.3 - Kontakt Fonts](6.3 - Kontakt Fonts)
-* [6.4 - Array-based operations constants](6.4 - Array-based operations constants)
+* [7.1 - System constants](7.1 - System constants)
+* [7.2 - UI constants](7.2 - UI constants)
+* [7.3 - Kontakt Fonts](7.3 - Kontakt Fonts)
+* [7.4 - Array-based operations constants](7.4 - Array-based operations constants)
