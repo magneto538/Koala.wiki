@@ -13,10 +13,16 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [Home](Home)
 
 ## 1 - Installation
+
+Before being able to run Koala and simplify your developing process, there are some tasks that require your attention.
+
 * [1.1 - Installation](1.1 - Installation)
 * [1.2 - Include Koala Library into your Script](1.2 - Include Koala Library into your Script)
 
 ## 2 - GUI features
+
+Koala Library features a ton of GUI functions to massively reduce the time you need to spend on scripting for your GUI.
+
 * [2.1 - GUI features](2.1 - GUI features)
 * [2.2 - Create UI controls](2.2 - Create UI controls)
 * [2.3 - Set UI controls data](2.3 - Set UI controls data)
@@ -26,6 +32,9 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [2.7 - UI control-specific functions](2.7 - UI control-specific functions)
 
 ## 3 - UI Families
+
+We wanted to be able to handle Scripts with a large amount of UI Controls. To do so, we introduced the concept of Families.
+
 * [3.1 - What are UI Families](3.1 - What are UI Families)
 * [3.2 - Set data by Family](3.2 - Set data by Family)
 * [3.3 - Retrieve data by Family](3.3 - Retrieve data by Family)
@@ -35,15 +44,16 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 
 ## 4 - Coding utilities and array operations
 
-KSP lacks of some really important coding features which can make the developer save a lot of time. When a programmer comes to KSP from a different language, he is likely to be disappointed by the need of re-think a lot of extremely simple tasks which have their dedicated functions (or methods, or how you wish to call them) in almost any other scripting language.
-
-Unfortunately, due to some theoretical limitations of KSP scripting language - such as the lack of dynamic arrays, just to pick one - it is still not possible to perform some tasks; what could be covered here, though, was covered in a pretty simple and clean way.
+KSP lacks of some really important coding features which can make the developer save a lot of time. Coming to KSP from another language might be weird at first: we tried to make the passage easiere, where possible.
 
 * [4.1 - Array-based operations](4.1 - Array-based operations)
 * [4.2 - Matrix-based operations](4.2 - Matrix-based operations)
 
 
 ## 5 - Realtime debugger
+
+The Realtime Debugger is a set of functions which allow the developer to handle in a simple, extremely powerful way many annoying debugging processes. 
+
 * [5.1 - Getting started](5.1 - Getting started)
 * [5.2 - UI debugging](5.2 - UI debugging)
 * [5.3 - MIDI and Events debugging](5.3 - MIDI and Events debugging)
@@ -51,6 +61,9 @@ Unfortunately, due to some theoretical limitations of KSP scripting language - s
 
 
 ## 6 - Constants
+
+Here's the collection of all the constants used by Koala and its functions.
+
 * [6.1 - System constants](6.1 - System constants)
 * [6.2 - UI constants](6.2 - UI constants)
 * [6.3 - Kontakt Fonts](6.3 - Kontakt Fonts)
