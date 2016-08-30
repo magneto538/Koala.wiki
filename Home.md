@@ -12,28 +12,28 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 
 * [Home](Home)
 
-## Installation
-* [Installation](Installation)
-* [Include Koala Library into your Script](Include Koala Library into your Script)
+## 1 - Installation
+* [1.1 - Installation](1.1 - Installation)
+* [1.2 - Include Koala Library into your Script](1.2 - Include Koala Library into your Script)
 
-## GUI features
-* [GUI features](GUI features)
-* [Create UI controls](Create UI controls)
-* [Set UI controls data](Set UI controls data)
-* [Get default UI controls data](Get default UI controls data)
-* [Get current UI controls data](Get current UI controls data)
-* [Reset UI controls data](Reset UI controls data)
-* [UI control-specific functions](UI control-specific functions)
+## 2 - GUI features
+* [2.1 - GUI features](2.1 - GUI features)
+* [2.2 - Create UI controls](2.2 - Create UI controls)
+* [2.3 - Set UI controls data](2.3 - Set UI controls data)
+* [2.4 - Get default UI controls data](2.4 - Get default UI controls data)
+* [2.5 - Get current UI controls data](2.5 - Get current UI controls data)
+* [2.6 - Reset UI controls data](2.6 - Reset UI controls data)
+* [2.7 - UI control-specific functions](2.7 - UI control-specific functions)
 
-## UI Families
-* [What are UI Families?](What are UI Families?)
-* [Set data by Family](Set data by Family)
-* [Retrieve data by Family](Retrieve data by Family)
-* [Reset data by Family](Reset data by Family)
-* [Advanced functions](Advanced functions)
+## 3 - UI Families
+* [3.1 - What are UI Families?](3.1 - What are UI Families?)
+* [3.2 - Set data by Family](3.2 - Set data by Family)
+* [3.3 - Retrieve data by Family](3.3 - Retrieve data by Family)
+* [3.4 - Reset data by Family](3.4 - Reset data by Family)
+* [3.5 - Advanced functions](3.5 - Advanced functions)
 
-## Constants
-* [System constants](System constants)
-* [UI constants](UI constants)
-* [Kontakt Fonts](Kontakt Fonts)
-* [Array-based operations constants](Array-based operations constants)
+## 4 - Constants
+* [4.1 - System constants](4.1 - System constants)
+* [4.2 - UI constants](4.2 - UI constants)
+* [4.3 - Kontakt Fonts](4.3 - Kontakt Fonts)
+* [4.4 - Array-based operations constants](4.4 - Array-based operations constants)
