@@ -44,7 +44,7 @@ We wanted to be able to handle Scripts with a large amount of UI Controls. To do
 
 ## 4 - Coding utilities and array operations
 
-KSP lacks of some really important coding features which can make the developer save a lot of time. Coming to KSP from another language might be weird at first: we tried to make the passage easiere, where possible.
+KSP lacks of some really important coding features which can make the developer save a lot of time. Coming to KSP from another language might be weird at first: we tried to make the passage easier, where possible.
 
 * [4.1 - Array-based operations](4.1 - Array-based operations)
 * [4.2 - Matrix-based operations](4.2 - Matrix-based operations)
