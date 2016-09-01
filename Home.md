@@ -6,7 +6,7 @@ The usage of this library will improve significantly the look and readability of
 
 Big thanks to [Sam Windell and his amazing fork of SublimeKSP](https://github.com/SamWindell/SublimeKSP). This library is entirely based on that. More info in the Wiki.
 
-**This guide assumes you are well-aware of what Kontakt Scripting is**. If you don’t, please be sure to check out KSP Manual (if you own Konakt, you will find it inside Kontakt documentation files). 
+**This guide assumes you are well-aware of what Kontakt Scripting is**. If you don’t, please be sure to check out KSP Reference Manual (if you own Konakt, you will find it inside Kontakt documentation files). 
 
 We are not going to explain basic Kontakt scripting features, so be sure to know them well.
 
@@ -78,7 +78,7 @@ Groups management in Kontakt is not good. At all. It lacks of many useful featur
 
 ## 7 - Engine Parameters and Effects
 
-Set of functions to help you add an FX and set its data without having to remember KSP's syntax (aka without having to go to KSP manual).
+Set of functions to help you add an FX and set its data without having to remember KSP's syntax (aka without having to go to KSP Reference Manual).
 
 * [7.1 - Engine Parameters and Effects](7.1 - Engine Parameters and Effects)
 * [7.2 - Add an FX](7.2 - Add an FX)
