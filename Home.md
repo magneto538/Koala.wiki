@@ -73,11 +73,20 @@ Groups management in Kontakt is not good. At all. It lacks of many useful featur
 * [6.3 - Process Folders of Groups](6.3 - Process Folders of Groups)
 
 
-## 7 - Constants
+## 7 - Engine Parameters and Effects
+
+Set of functions to help you add an FX and set its data without having to remember KSP's syntax (aka without having to go to KSP manual).
+
+* [7.1 - Engine Parameters and Effects](7.1 - Engine Parameters and Effects)
+* [7.2 - Add an FX](7.2 - Add an FX)
+* [7.3 - Set Engine Parameters](7.3 - Set Engine Parameters)
+
+
+## 8 - Constants
 
 Here's the collection of all the constants used by Koala and its functions.
 
-* [7.1 - System constants](7.1 - System constants)
-* [7.2 - UI constants](7.2 - UI constants)
-* [7.3 - Kontakt Fonts](7.3 - Kontakt Fonts)
-* [7.4 - Array-based operations constants](7.4 - Array-based operations constants)
+* [8.1 - System constants](8.1 - System constants)
+* [8.2 - UI constants](8.2 - UI constants)
+* [8.3 - Kontakt Fonts](8.3 - Kontakt Fonts)
+* [8.4 - Array-based operations constants](8.4 - Array-based operations constants)
