@@ -51,6 +51,7 @@ KSP lacks of some really important coding features which can make the developer 
 
 * [4.1 - Array-based operations](4.1 - Array-based operations)
 * [4.2 - Matrix-based operations](4.2 - Matrix-based operations)
+* [4.3 - Misc functions](4.3 - Misc functions)
 
 
 ## 5 - Realtime debugger
@@ -62,6 +63,8 @@ The Realtime Debugger is a set of functions which allow the developer to handle 
 * [5.3 - UI debugging](5.3 - UI debugging)
 * [5.4 - MIDI and Events debugging](5.4 - MIDI and Events debugging)
 * [5.5 - Assignable UI controls](5.5 - Assignable UI controls)
+* [5.6 - Live log console](5.6 - Live log console)
+* [5.7 - Groups debugging](5.7 - Groups debugging)
 
 
 ## 6 - Groups 
