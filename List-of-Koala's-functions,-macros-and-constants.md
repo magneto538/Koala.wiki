@@ -57,6 +57,7 @@
 * `DEBUG.on_rpn_nrpn`
 * `DEBUG.on_ui_control`
 * `DEBUG.on_ui_update`
+* `DEBUG.show_value`
 * `disallow_group_folder`
 
 ## E	
