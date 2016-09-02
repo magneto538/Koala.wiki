@@ -7,7 +7,9 @@
 * `add_group_id`
 * `add_group_name`
 * `add_menu_entry`
+* `ALL_FAMILIES`
 * `ALL_ROWS`
+* `ALL_TYPES`
 * `allow_group_folder`
 
 ## B
