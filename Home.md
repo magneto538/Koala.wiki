@@ -74,6 +74,7 @@ Groups management in Kontakt is not good. At all. It lacks of many useful featur
 * [6.1 - Introduction to Folders of Groups](6.1 - Introduction to Folders of Groups)
 * [6.2 - Organise Groups into Folders](6.2 - Organise Groups into Folders)
 * [6.3 - Process Folders of Groups](6.3 - Process Folders of Groups)
+* [6.4 - Process single Groups](6.4 - Process single Groups)
 
 
 ## 7 - Engine Parameters and Effects
