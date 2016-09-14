@@ -97,6 +97,7 @@
 * `get_value`
 * `get_visibility`
 * `get_width`
+* `group_allow_state`
 * `group_fx`
 * `group_fx_par`
 	
