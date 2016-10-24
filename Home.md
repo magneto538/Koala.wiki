@@ -84,6 +84,7 @@ Set of functions to help you add an FX and set its data without having to rememb
 * [7.1 - Engine Parameters and Effects](7.1 - Engine Parameters and Effects)
 * [7.2 - Add an FX](7.2 - Add an FX)
 * [7.3 - Set Engine Parameters](7.3 - Set Engine Parameters)
+* [7.4 - Get Engine Parameters](7.4 - Get Engine Parameters)
 
 
 ## 8 - Constants

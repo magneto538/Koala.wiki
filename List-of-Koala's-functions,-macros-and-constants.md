@@ -79,6 +79,7 @@
 	
 
 ## G
+* `get_bus_fx_par`
 * `get_def_height`
 * `get_def_picture`
 * `get_def_pos_x`
@@ -88,11 +89,14 @@
 * `get_family_ctrl_amount`
 * `get_family_values`
 * `get_group_folder`
+* `get_group_fx_par`
 * `get_height`
+* `get_insert_fx_par`
 * `get_picture`
 * `get_picture_state`
 * `get_pos_x`
 * `get_pos_y`
+* `get_send_fx_par`
 * `get_type`
 * `get_value`
 * `get_visibility`
