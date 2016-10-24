@@ -80,6 +80,9 @@
 
 ## G
 * `get_bus_fx_par`
+* `get_ctrl_family`
+* `get_ctrl_max`
+* `get_ctrl_min`
 * `get_def_height`
 * `get_def_picture`
 * `get_def_pos_x`
