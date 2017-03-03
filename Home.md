@@ -1,5 +1,3 @@
-### Koala v1.0.0's guide was a PDF file which came with the library. The guide has been completely moved to GitHub Wiki.
-
 This library (hereby known as "Koala”) is a collection of functions and macros which enormously simplify the process of writing scripts in Kontakt KSP scripting language.
 
 The usage of this library will improve significantly the look and readability of your scripts, as well as allowing super fast access to advanced functions not available with standard KSP code. 
@@ -15,12 +13,14 @@ We are not going to explain basic Kontakt scripting features, so be sure to know
 * [Home](Home)
 * [List of Koala's functions, macros and constants](List of Koala's functions, macros and constants)
 
+
 ## 1 - Installation
 
 Before being able to run Koala and simplify your developing process, there are some tasks that require your attention.
 
 * [1.1 - Installation](1.1 - Installation)
 * [1.2 - Include Koala Library into your Script](1.2 - Include Koala Library into your Script)
+
 
 ## 2 - GUI features
 
@@ -33,6 +33,7 @@ Koala Library features a ton of GUI functions to massively reduce the time you n
 * [2.5 - Get current UI controls data](2.5 - Get current UI controls data)
 * [2.6 - Reset UI controls data](2.6 - Reset UI controls data)
 * [2.7 - UI control-specific functions](2.7 - UI control-specific functions)
+
 
 ## 3 - UI Families
 
@@ -95,3 +96,10 @@ Here's the collection of all the constants used by Koala and its functions.
 * [8.2 - UI constants](8.2 - UI constants)
 * [8.3 - Kontakt Fonts](8.3 - Kontakt Fonts)
 * [8.4 - Array-based operations constants](8.4 - Array-based operations constants)
+
+
+## 9 - Math
+
+New Math functions. Some of these are compatible only with Kontakt 5.6 and greater.
+
+* [9.1 - Math](9.1 - Math)
