@@ -52,7 +52,7 @@ KSP lacks of some really important coding features which can make the developer 
 
 * [4.1 - Array-based operations](4.1---Array-based-operations)
 * [4.2 - Matrix-based operations](4.2---Matrix-based-operations)
-* [4.3 - Misc functions](4.3---Misc functions)
+* [4.3 - Misc functions](4.3---Misc-functions)
 
 
 ## 5 - Realtime debugger
@@ -94,7 +94,7 @@ Here's the collection of all the constants used by Koala and its functions.
 
 * [8.1 - System constants](8.1---System-constants)
 * [8.2 - UI constants](8.2---UI-constants)
-* [8.3 - Kontakt Fonts](8.3---Kontakt Fonts)
+* [8.3 - Kontakt Fonts](8.3---Kontakt-Fonts)
 * [8.4 - Array-based operations constants](8.4---Array-based-operations-constants)
 
 
