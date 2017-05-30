@@ -68,6 +68,30 @@
 	
 
 ## E	
+* `E2V.ARFreq`
+* `E2V.AtkTime`
+* `E2V.DAFTFreq`
+* `E2V.DRTime`
+* `E2V.DlyTime`
+* `E2V.EqBW`
+* `E2V.EqFreq`
+* `E2V.EqGain`
+* `E2V.HBFreq`
+* `E2V.HP2Freq`
+* `E2V.LFOFreq`
+* `E2V.LPFreq`
+* `E2V.ProFreq`
+* `E2V.SGEqBW`
+* `E2V.SGEqFreq_HF`
+* `E2V.SGEqFreq_HMF`
+* `E2V.SGEqFreq_LF`
+* `E2V.SGEqFreq_LMF`
+* `E2V.SGEqGain`
+* `E2V.SVFreq`
+* `E2V.SVMFreq`
+* `E2V.V3x2Freq`
+* `E2V.tune`
+* `E2V.volume`
 * `empty`
 * `engine_par_all_grp`
 * `engine_par_grp`
@@ -224,6 +248,30 @@
 
 
 ## V
+* `V2E.ARFreq`
+* `V2E.AtkTime`
+* `V2E.DRTime`
+* `V2E.DlyTime`
+* `V2E.EqBW`
+* `V2E.EqFreq`
+* `V2E.EqGain`
+* `V2E.HBFreq`
+* `V2E.HP2Freq`
+* `V2E.HPLFreq`
+* `V2E.LFOFreq`
+* `V2E.LPFreq`
+* `V2E.ProFreq`
+* `V2E.SGEqBW`
+* `V2E.SGEqFreq_HF`
+* `V2E.SGEqFreq_HMF`
+* `V2E.SGEqFreq_LF`
+* `V2E.SGEqFreq_LMF`
+* `V2E.SGEqGain`
+* `V2E.SVFreq`
+* `V2E.SVMFreq`
+* `V2E.V3x2Freq`
+* `V2E.tune`
+* `V2E.volume`
 * `VALUE_EDITS`
 * `VERTICAL`
 * `VISIBLE`

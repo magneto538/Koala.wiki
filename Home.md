@@ -104,3 +104,10 @@ New Math and Boolean functions. Some of these are compatible only with Kontakt 5
 
 * [9.1 - Math](9.1---Math)
 * [9.2 - Boolean](9.2---Boolean)
+
+
+## 10 - Engine Math: porting of BigBob's Math Library
+
+BigBob's Math Library is amazing. Koala brings it to the next level.
+
+* [10.1 - Engine Math](10.1---Engine-Math)
