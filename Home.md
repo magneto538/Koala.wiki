@@ -39,10 +39,11 @@ Koala Library features a ton of GUI functions to massively reduce the time you n
 We wanted to be able to handle Scripts with a large amount of UI Controls. To do so, we introduced the concept of Families.
 
 * [3.1 - What are UI Families](3.1---What-are-UI-Families)
-* [3.2 - Set data by Family](3.2---Set-data-by-Family)
-* [3.3 - Retrieve data by Family](3.3---Retrieve-data-by-Family)
-* [3.4 - Reset data by Family](3.4---Reset-data-by-Family)
-* [3.5 - Advanced functions](3.5---Advanced-functions)
+* [3.2 - Assign a UI Control to multiple Families](3.2---Assign-a-UI-control-to-multiple-families)
+* [3.3 - Set data by Family](3.3---Set-data-by-Family)
+* [3.4 - Retrieve data by Family](3.4---Retrieve-data-by-Family)
+* [3.5 - Reset data by Family](3.5---Reset-data-by-Family)
+* [3.6 - Advanced functions](3.6---Advanced-functions)
 
 
 ## 4 - Coding utilities and array operations
