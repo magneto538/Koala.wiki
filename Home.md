@@ -96,6 +96,7 @@ Here's the collection of all the constants used by Koala and its functions.
 * [8.2 - UI constants](8.2---UI-constants)
 * [8.3 - Kontakt Fonts](8.3---Kontakt-Fonts)
 * [8.4 - Array-based operations constants](8.4---Array-based-operations-constants)
+* [8.5 - Math Constants](8.5---Math-constants)
 
 
 ## 9 - Math and Bool
@@ -103,7 +104,8 @@ Here's the collection of all the constants used by Koala and its functions.
 New Math and Boolean functions. Some of these are compatible only with Kontakt 5.6 and greater.
 
 * [9.1 - Math](9.1---Math)
-* [9.2 - Boolean](9.2---Boolean)
+* [9.2 - Math: easing functions](9.2---Math-easing-functions)
+* [9.3 - Boolean](9.3---Boolean)
 
 
 ## 10 - Engine Math: porting of BigBob's Math Library
