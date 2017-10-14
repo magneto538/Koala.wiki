@@ -66,6 +66,7 @@ The Realtime Debugger is a set of functions which allow the developer to handle 
 * [5.5 - Assignable UI controls](5.5---Assignable-UI-controls)
 * [5.6 - Live log console](5.6---Live-log-console)
 * [5.7 - Groups debugging](5.7---Groups-debugging)
+* [5.8 - Live Monitor](5.8---Live-Monitor)
 
 
 ## 6 - Groups 
